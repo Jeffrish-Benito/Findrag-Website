@@ -1,0 +1,10 @@
+{
+  "name": "findrag-download-site",
+  "private": true,
+  "version": "1.0.0",
+  "description": "The official Findrag Android download website.",
+  "scripts": {
+    "dev": "node server.mjs",
+    "start": "node server.mjs"
+  }
+}
