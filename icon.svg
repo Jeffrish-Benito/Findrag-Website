@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 108" width="512" height="512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="108" y2="108" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#1A2030"/><stop offset="0.65" stop-color="#0A0C10"/><stop offset="1" stop-color="#10201B"/>
+    </linearGradient>
+    <linearGradient id="ring" x1="25" y1="25" x2="83" y2="83" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#E6C97E" stop-opacity="0.6"/><stop offset="1" stop-color="#C8A14B" stop-opacity="0.13"/>
+    </linearGradient>
+    <linearGradient id="f" x1="43" y1="35" x2="67" y2="71" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#F1D58B"/><stop offset="1" stop-color="#C8A14B"/>
+    </linearGradient>
+  </defs>
+  <rect width="108" height="108" rx="24" fill="url(#bg)"/>
+  <circle cx="54" cy="54" r="29" fill="none" stroke="url(#ring)" stroke-width="2.2"/>
+  <path d="M43,71 L43,42 A7,7 0 0 1 50,35 L67,35 M43,54 L61,54" fill="none" stroke="url(#f)" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M37,78 C46,72 52,81 61,74 S72,64 77,59" fill="none" stroke="#4BE3A2" stroke-width="3.4" stroke-linecap="round"/>
+  <circle cx="77" cy="59" r="3.6" fill="#4BE3A2"/>
+</svg>
