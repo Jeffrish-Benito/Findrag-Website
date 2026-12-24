@@ -14,7 +14,9 @@
 }
 
 * { box-sizing: border-box; margin: 0; }
-html { color-scheme: dark; }
+html { color-scheme: dark; -webkit-user-select: none;
+  user-select: none;
+  -webkit-tap-highlight-color: transparent; }
 
 body {
   min-height: 100svh;
